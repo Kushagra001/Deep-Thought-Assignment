@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Thought Assignment</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="https://deepthought.education/assets/images/logo/logo.svg" alt="Deep Thought Logo" class="logo">
+        </div>
+        <nav class="nav-icons">
+            <a href="#" class="nav-item"><i class="fa-solid fa-house"></i></a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-binoculars"></i></a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-screwdriver-wrench"></i></a>
+            <a href="#" class="nav-item"><i class="fa-solid fa-bell"></i></a>
+            <a href="#" class="profile-icon"></a>
+            <a href="#" class="nav-item three-dots"><i class="fa-solid fa-ellipsis-vertical"></i></a>
+        </nav>
+    </header>
+
+    <div class="app-container">
+
+        <aside class="journey-board collapsed" id="journey-board">
+            <div class="jb-header">
+                <h3 class="jb-title">Journey Board</h3>
+                <button class="jb-toggle-btn" id="jb-toggle-arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="jb-content">
+                <ul id="jb-list">
+                    <!-- Dynamic List Items -->
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="main-header-row">
+                <h1 class="project-title">Technical Project Management</h1>
+                <button class="submit-btn">Submit Task</button>
+            </div>
+
+            <div class="project-meta">
+                <h2>Explore the world of management</h2>
+                <p>As a project manager, you play an important role in leading a project through initiation, planning, execution, monitoring, controlling and completion. How? Do you want to manage each and every step of your life?</p>
+            </div>
+
+            
+            <div class="assets-grid" id="assets-grid">
+                <!-- Assets -->
+            </div>
+        </main>
+
+        <aside class="notice-board">
+            <div class="nb-tab">
+                <span>N</span>
+                <span>o</span>
+                <span>t</span>
+                <span>i</span>
+                <span>c</span>
+                <span>e</span>
+                <br>
+                <span>B</span>
+                <span>o</span>
+                <span>a</span>
+                <span>r</span>
+                <span>d</span>
+            </div>
+        </aside>
+
+        <div class="floating-actions">
+            <button class="fa-btn help-btn"><i class="fa-solid fa-question"></i></button>
+            <button class="fa-btn meeting-btn"><i class="fa-solid fa-people-group"></i></button>
+            <button class="fa-btn calendar-btn"><i class="fa-solid fa-calendar-days"></i></button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
